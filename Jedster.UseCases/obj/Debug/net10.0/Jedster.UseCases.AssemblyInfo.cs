@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Jedster.UseCases")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9f61eb79ef3b2b205408842fb68cd6dfc5562120")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b63dcf4bd437d285aa5794813807a2048cad5957")]
 [assembly: System.Reflection.AssemblyProductAttribute("Jedster.UseCases")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Jedster.UseCases")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
