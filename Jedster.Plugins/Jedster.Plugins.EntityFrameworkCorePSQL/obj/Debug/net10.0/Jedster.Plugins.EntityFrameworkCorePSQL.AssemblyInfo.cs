@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Jedster.Plugins.EntityFrameworkCorePSQL")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+56f9f1994701e4dcb6871eb5c7f1cd249d7d6b8f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a85d18603e77dc42e9eb088823354422f71a8664")]
 [assembly: System.Reflection.AssemblyProductAttribute("Jedster.Plugins.EntityFrameworkCorePSQL")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Jedster.Plugins.EntityFrameworkCorePSQL")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
