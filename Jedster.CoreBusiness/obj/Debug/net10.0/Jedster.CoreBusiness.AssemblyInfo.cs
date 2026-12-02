@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Jedster.CoreBusiness")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b63dcf4bd437d285aa5794813807a2048cad5957")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+56f9f1994701e4dcb6871eb5c7f1cd249d7d6b8f")]
 [assembly: System.Reflection.AssemblyProductAttribute("Jedster.CoreBusiness")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Jedster.CoreBusiness")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

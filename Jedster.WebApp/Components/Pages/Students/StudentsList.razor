@@ -1,9 +1,12 @@
 @page "/alunos"
+@using Microsoft.AspNetCore.Authorization
+@attribute [Authorize]
+
 
 <h3>Lista dos alunos</h3>
 
 <StudentsListComponent/>
 
 @code {
-    
+    }
 }

@@ -16,13 +16,14 @@ using Jedster.UseCases.Students;
 using Jedster.UseCases.Students.Interfaces;
 using Jedster.UseCases.Teachers;
 using Jedster.UseCases.Teachers.Interfaces;
-using Jedster.WebApp;
 using Jedster.WebApp.Components;
 using Microsoft.AspNetCore.Components.Authorization;
 using Microsoft.AspNetCore.Components.Server;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.VisualStudio.Web.CodeGenerators.Mvc.Templates.BlazorIdentity;
 using MudBlazor.Services;
+using IdentityRevalidatingAuthenticationStateProvider = Jedster.WebApp.IdentityRevalidatingAuthenticationStateProvider;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -48,17 +49,19 @@ builder.Services.AddAuthentication(options =>
     })
     .AddIdentityCookies();
 
+
 builder.Services.AddIdentityCore<JedsterUser>(options =>
     {
         options.Password.RequireDigit = true;
         options.Password.RequiredLength = 6;
-        options.Password.RequireNonAlphanumeric = false;
+        options.Password.RequireNonAlphanumeric = true;
         options.SignIn.RequireConfirmedAccount = false;
     })
     .AddRoles<IdentityRole>()
     .AddEntityFrameworkStores<JedsterContext>()
     .AddSignInManager()
     .AddDefaultTokenProviders();
+
 
 // 3. Authorization Policies (Hierarchical or Exact)
 builder.Services.AddAuthorization(options =>
@@ -136,7 +139,6 @@ var app = builder.Build();
 if (!app.Environment.IsDevelopment())
 {
     app.UseExceptionHandler("/Error", createScopeForErrors: true);
-    // The default HSTS value is 30 days. You may want to change this for production scenarios, see https://aka.ms/aspnetcore-hsts.
     app.UseHsts();
 }
 app.UseStatusCodePagesWithReExecute("/not-found", createScopeForStatusCodePages: true);
@@ -146,6 +148,7 @@ app.UseHttpsRedirection();
 app.UseAuthentication();
 app.UseAuthorization();
 app.UseAntiforgery();
+
 
 app.MapStaticAssets();
 app.MapRazorComponents<App>()
