@@ -1,25 +1,26 @@
 {
   "format": 1,
   "restore": {
-    "/home/Noodle/Fatec/Jedster/Jedster.CoreBusiness/Jedster.CoreBusiness.csproj": {}
+    "/Users/simon.tumanov-ext/fatec/jedster/Jedster.CoreBusiness/Jedster.CoreBusiness.csproj": {}
   },
   "projects": {
-    "/home/Noodle/Fatec/Jedster/Jedster.CoreBusiness/Jedster.CoreBusiness.csproj": {
+    "/Users/simon.tumanov-ext/fatec/jedster/Jedster.CoreBusiness/Jedster.CoreBusiness.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/Noodle/Fatec/Jedster/Jedster.CoreBusiness/Jedster.CoreBusiness.csproj",
+        "projectUniqueName": "/Users/simon.tumanov-ext/fatec/jedster/Jedster.CoreBusiness/Jedster.CoreBusiness.csproj",
         "projectName": "Jedster.CoreBusiness",
-        "projectPath": "/home/Noodle/Fatec/Jedster/Jedster.CoreBusiness/Jedster.CoreBusiness.csproj",
-        "packagesPath": "/home/Noodle/.nuget/packages/",
-        "outputPath": "/home/Noodle/Fatec/Jedster/Jedster.CoreBusiness/obj/",
+        "projectPath": "/Users/simon.tumanov-ext/fatec/jedster/Jedster.CoreBusiness/Jedster.CoreBusiness.csproj",
+        "packagesPath": "/Users/simon.tumanov-ext/.nuget/packages/",
+        "outputPath": "/Users/simon.tumanov-ext/fatec/jedster/Jedster.CoreBusiness/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "/home/Noodle/.nuget/NuGet/NuGet.Config"
+          "/Users/simon.tumanov-ext/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net11.0"
         ],
         "sources": {
+          "/usr/local/share/dotnet/library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -61,7 +62,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/home/Noodle/.dotnet/sdk/11.0.100/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/11.0.100/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.Extensions.Caching.Abstractions": "(,11.0.32767]",

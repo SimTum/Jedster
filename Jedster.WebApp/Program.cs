@@ -20,6 +20,7 @@ using Jedster.WebApp.Components;
 using Microsoft.AspNetCore.Components.Authorization;
 using Microsoft.AspNetCore.Components.Server;
 using Microsoft.AspNetCore.Identity;
+using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.VisualStudio.Web.CodeGenerators.Mvc.Templates.BlazorIdentity;
 using MudBlazor.Services;
@@ -56,6 +57,10 @@ builder.Services.AddIdentityCore<JedsterUser>(options =>
         options.Password.RequiredLength = 6;
         options.Password.RequireNonAlphanumeric = true;
         options.SignIn.RequireConfirmedAccount = false;
+        options.Lockout.DefaultLockoutTimeSpan = TimeSpan.FromMinutes(10);
+        options.Lockout.MaxFailedAccessAttempts = 5;
+        options.Lockout.AllowedForNewUsers = true;
+        
     })
     .AddRoles<IdentityRole>()
     .AddEntityFrameworkStores<JedsterContext>()
@@ -134,6 +139,26 @@ builder.Services.AddTransient<IDeleteLessonUseCase, DeleteLessonUseCase>();
 builder.Services.AddMudServices();
 
 var app = builder.Build();
+
+app.MapPost("/Account/Logout", async (
+    SignInManager<JedsterUser> signInManager,
+    [FromForm] string? returnUrl) =>
+{
+    await signInManager.SignOutAsync();
+    return TypedResults.LocalRedirect(string.IsNullOrEmpty(returnUrl) ? "/" : returnUrl);
+});
+
+using (var scope = app.Services.CreateScope())
+{
+    var roleManager = scope.ServiceProvider.GetRequiredService<RoleManager<IdentityRole>>();
+    foreach (var role in new[] { UserRoles.Admin, UserRoles.Teacher, UserRoles.Student })
+    {
+        if (!await roleManager.RoleExistsAsync(role))
+        {
+            await roleManager.CreateAsync(new IdentityRole(role));
+        }
+    }
+}
 
 // Configure the HTTP request pipeline.
 if (!app.Environment.IsDevelopment())

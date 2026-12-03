@@ -1,25 +1,26 @@
 {
   "format": 1,
   "restore": {
-    "/home/Noodle/Fatec/Jedster/Jedster.WebApp/Jedster.WebApp.csproj": {}
+    "/Users/simon.tumanov-ext/fatec/jedster/Jedster.WebApp/Jedster.WebApp.csproj": {}
   },
   "projects": {
-    "/home/Noodle/Fatec/Jedster/Jedster.CoreBusiness/Jedster.CoreBusiness.csproj": {
+    "/Users/simon.tumanov-ext/fatec/jedster/Jedster.CoreBusiness/Jedster.CoreBusiness.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/Noodle/Fatec/Jedster/Jedster.CoreBusiness/Jedster.CoreBusiness.csproj",
+        "projectUniqueName": "/Users/simon.tumanov-ext/fatec/jedster/Jedster.CoreBusiness/Jedster.CoreBusiness.csproj",
         "projectName": "Jedster.CoreBusiness",
-        "projectPath": "/home/Noodle/Fatec/Jedster/Jedster.CoreBusiness/Jedster.CoreBusiness.csproj",
-        "packagesPath": "/home/Noodle/.nuget/packages/",
-        "outputPath": "/home/Noodle/Fatec/Jedster/Jedster.CoreBusiness/obj/",
+        "projectPath": "/Users/simon.tumanov-ext/fatec/jedster/Jedster.CoreBusiness/Jedster.CoreBusiness.csproj",
+        "packagesPath": "/Users/simon.tumanov-ext/.nuget/packages/",
+        "outputPath": "/Users/simon.tumanov-ext/fatec/jedster/Jedster.CoreBusiness/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "/home/Noodle/.nuget/NuGet/NuGet.Config"
+          "/Users/simon.tumanov-ext/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net11.0"
         ],
         "sources": {
+          "/usr/local/share/dotnet/library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -61,7 +62,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/home/Noodle/.dotnet/sdk/11.0.100/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/11.0.100/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.Extensions.Caching.Abstractions": "(,11.0.32767]",
@@ -375,22 +376,23 @@
         }
       }
     },
-    "/home/Noodle/Fatec/Jedster/Jedster.Plugins/Jedster.Plugins.EntityFrameworkCorePSQL/Jedster.Plugins.EntityFrameworkCorePSQL.csproj": {
+    "/Users/simon.tumanov-ext/fatec/jedster/Jedster.Plugins/Jedster.Plugins.EntityFrameworkCorePSQL/Jedster.Plugins.EntityFrameworkCorePSQL.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/Noodle/Fatec/Jedster/Jedster.Plugins/Jedster.Plugins.EntityFrameworkCorePSQL/Jedster.Plugins.EntityFrameworkCorePSQL.csproj",
+        "projectUniqueName": "/Users/simon.tumanov-ext/fatec/jedster/Jedster.Plugins/Jedster.Plugins.EntityFrameworkCorePSQL/Jedster.Plugins.EntityFrameworkCorePSQL.csproj",
         "projectName": "Jedster.Plugins.EntityFrameworkCorePSQL",
-        "projectPath": "/home/Noodle/Fatec/Jedster/Jedster.Plugins/Jedster.Plugins.EntityFrameworkCorePSQL/Jedster.Plugins.EntityFrameworkCorePSQL.csproj",
-        "packagesPath": "/home/Noodle/.nuget/packages/",
-        "outputPath": "/home/Noodle/Fatec/Jedster/Jedster.Plugins/Jedster.Plugins.EntityFrameworkCorePSQL/obj/",
+        "projectPath": "/Users/simon.tumanov-ext/fatec/jedster/Jedster.Plugins/Jedster.Plugins.EntityFrameworkCorePSQL/Jedster.Plugins.EntityFrameworkCorePSQL.csproj",
+        "packagesPath": "/Users/simon.tumanov-ext/.nuget/packages/",
+        "outputPath": "/Users/simon.tumanov-ext/fatec/jedster/Jedster.Plugins/Jedster.Plugins.EntityFrameworkCorePSQL/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "/home/Noodle/.nuget/NuGet/NuGet.Config"
+          "/Users/simon.tumanov-ext/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net11.0"
         ],
         "sources": {
+          "/usr/local/share/dotnet/library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -398,11 +400,11 @@
             "framework": "net11.0",
             "targetAlias": "net11.0",
             "projectReferences": {
-              "/home/Noodle/Fatec/Jedster/Jedster.CoreBusiness/Jedster.CoreBusiness.csproj": {
-                "projectPath": "/home/Noodle/Fatec/Jedster/Jedster.CoreBusiness/Jedster.CoreBusiness.csproj"
+              "/Users/simon.tumanov-ext/fatec/jedster/Jedster.CoreBusiness/Jedster.CoreBusiness.csproj": {
+                "projectPath": "/Users/simon.tumanov-ext/fatec/jedster/Jedster.CoreBusiness/Jedster.CoreBusiness.csproj"
               },
-              "/home/Noodle/Fatec/Jedster/Jedster.UseCases/Jedster.UseCases.csproj": {
-                "projectPath": "/home/Noodle/Fatec/Jedster/Jedster.UseCases/Jedster.UseCases.csproj"
+              "/Users/simon.tumanov-ext/fatec/jedster/Jedster.UseCases/Jedster.UseCases.csproj": {
+                "projectPath": "/Users/simon.tumanov-ext/fatec/jedster/Jedster.UseCases/Jedster.UseCases.csproj"
               }
             }
           }
@@ -461,7 +463,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/home/Noodle/.dotnet/sdk/11.0.100/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/11.0.100/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.Extensions.Caching.Abstractions": "(,11.0.32767]",
@@ -775,22 +777,23 @@
         }
       }
     },
-    "/home/Noodle/Fatec/Jedster/Jedster.Plugins/Jedster.Plugins.InMemory/Jedster.Plugins.InMemory.csproj": {
+    "/Users/simon.tumanov-ext/fatec/jedster/Jedster.Plugins/Jedster.Plugins.InMemory/Jedster.Plugins.InMemory.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/Noodle/Fatec/Jedster/Jedster.Plugins/Jedster.Plugins.InMemory/Jedster.Plugins.InMemory.csproj",
+        "projectUniqueName": "/Users/simon.tumanov-ext/fatec/jedster/Jedster.Plugins/Jedster.Plugins.InMemory/Jedster.Plugins.InMemory.csproj",
         "projectName": "Jedster.Plugins.InMemory",
-        "projectPath": "/home/Noodle/Fatec/Jedster/Jedster.Plugins/Jedster.Plugins.InMemory/Jedster.Plugins.InMemory.csproj",
-        "packagesPath": "/home/Noodle/.nuget/packages/",
-        "outputPath": "/home/Noodle/Fatec/Jedster/Jedster.Plugins/Jedster.Plugins.InMemory/obj/",
+        "projectPath": "/Users/simon.tumanov-ext/fatec/jedster/Jedster.Plugins/Jedster.Plugins.InMemory/Jedster.Plugins.InMemory.csproj",
+        "packagesPath": "/Users/simon.tumanov-ext/.nuget/packages/",
+        "outputPath": "/Users/simon.tumanov-ext/fatec/jedster/Jedster.Plugins/Jedster.Plugins.InMemory/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "/home/Noodle/.nuget/NuGet/NuGet.Config"
+          "/Users/simon.tumanov-ext/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net11.0"
         ],
         "sources": {
+          "/usr/local/share/dotnet/library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -798,8 +801,8 @@
             "framework": "net11.0",
             "targetAlias": "net11.0",
             "projectReferences": {
-              "/home/Noodle/Fatec/Jedster/Jedster.UseCases/Jedster.UseCases.csproj": {
-                "projectPath": "/home/Noodle/Fatec/Jedster/Jedster.UseCases/Jedster.UseCases.csproj"
+              "/Users/simon.tumanov-ext/fatec/jedster/Jedster.UseCases/Jedster.UseCases.csproj": {
+                "projectPath": "/Users/simon.tumanov-ext/fatec/jedster/Jedster.UseCases/Jedster.UseCases.csproj"
               }
             }
           }
@@ -836,7 +839,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/home/Noodle/.dotnet/sdk/11.0.100/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/11.0.100/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.Extensions.Caching.Abstractions": "(,11.0.32767]",
@@ -1150,22 +1153,23 @@
         }
       }
     },
-    "/home/Noodle/Fatec/Jedster/Jedster.UseCases/Jedster.UseCases.csproj": {
+    "/Users/simon.tumanov-ext/fatec/jedster/Jedster.UseCases/Jedster.UseCases.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/Noodle/Fatec/Jedster/Jedster.UseCases/Jedster.UseCases.csproj",
+        "projectUniqueName": "/Users/simon.tumanov-ext/fatec/jedster/Jedster.UseCases/Jedster.UseCases.csproj",
         "projectName": "Jedster.UseCases",
-        "projectPath": "/home/Noodle/Fatec/Jedster/Jedster.UseCases/Jedster.UseCases.csproj",
-        "packagesPath": "/home/Noodle/.nuget/packages/",
-        "outputPath": "/home/Noodle/Fatec/Jedster/Jedster.UseCases/obj/",
+        "projectPath": "/Users/simon.tumanov-ext/fatec/jedster/Jedster.UseCases/Jedster.UseCases.csproj",
+        "packagesPath": "/Users/simon.tumanov-ext/.nuget/packages/",
+        "outputPath": "/Users/simon.tumanov-ext/fatec/jedster/Jedster.UseCases/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "/home/Noodle/.nuget/NuGet/NuGet.Config"
+          "/Users/simon.tumanov-ext/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net11.0"
         ],
         "sources": {
+          "/usr/local/share/dotnet/library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -1173,8 +1177,8 @@
             "framework": "net11.0",
             "targetAlias": "net11.0",
             "projectReferences": {
-              "/home/Noodle/Fatec/Jedster/Jedster.CoreBusiness/Jedster.CoreBusiness.csproj": {
-                "projectPath": "/home/Noodle/Fatec/Jedster/Jedster.CoreBusiness/Jedster.CoreBusiness.csproj"
+              "/Users/simon.tumanov-ext/fatec/jedster/Jedster.CoreBusiness/Jedster.CoreBusiness.csproj": {
+                "projectPath": "/Users/simon.tumanov-ext/fatec/jedster/Jedster.CoreBusiness/Jedster.CoreBusiness.csproj"
               }
             }
           }
@@ -1211,7 +1215,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/home/Noodle/.dotnet/sdk/11.0.100/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/11.0.100/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.Extensions.Caching.Abstractions": "(,11.0.32767]",
@@ -1525,22 +1529,23 @@
         }
       }
     },
-    "/home/Noodle/Fatec/Jedster/Jedster.WebApp/Jedster.WebApp.csproj": {
+    "/Users/simon.tumanov-ext/fatec/jedster/Jedster.WebApp/Jedster.WebApp.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/Noodle/Fatec/Jedster/Jedster.WebApp/Jedster.WebApp.csproj",
+        "projectUniqueName": "/Users/simon.tumanov-ext/fatec/jedster/Jedster.WebApp/Jedster.WebApp.csproj",
         "projectName": "Jedster.WebApp",
-        "projectPath": "/home/Noodle/Fatec/Jedster/Jedster.WebApp/Jedster.WebApp.csproj",
-        "packagesPath": "/home/Noodle/.nuget/packages/",
-        "outputPath": "/home/Noodle/Fatec/Jedster/Jedster.WebApp/obj/",
+        "projectPath": "/Users/simon.tumanov-ext/fatec/jedster/Jedster.WebApp/Jedster.WebApp.csproj",
+        "packagesPath": "/Users/simon.tumanov-ext/.nuget/packages/",
+        "outputPath": "/Users/simon.tumanov-ext/fatec/jedster/Jedster.WebApp/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "/home/Noodle/.nuget/NuGet/NuGet.Config"
+          "/Users/simon.tumanov-ext/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net11.0"
         ],
         "sources": {
+          "/usr/local/share/dotnet/library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -1548,17 +1553,17 @@
             "framework": "net11.0",
             "targetAlias": "net11.0",
             "projectReferences": {
-              "/home/Noodle/Fatec/Jedster/Jedster.CoreBusiness/Jedster.CoreBusiness.csproj": {
-                "projectPath": "/home/Noodle/Fatec/Jedster/Jedster.CoreBusiness/Jedster.CoreBusiness.csproj"
+              "/Users/simon.tumanov-ext/fatec/jedster/Jedster.CoreBusiness/Jedster.CoreBusiness.csproj": {
+                "projectPath": "/Users/simon.tumanov-ext/fatec/jedster/Jedster.CoreBusiness/Jedster.CoreBusiness.csproj"
               },
-              "/home/Noodle/Fatec/Jedster/Jedster.Plugins/Jedster.Plugins.EntityFrameworkCorePSQL/Jedster.Plugins.EntityFrameworkCorePSQL.csproj": {
-                "projectPath": "/home/Noodle/Fatec/Jedster/Jedster.Plugins/Jedster.Plugins.EntityFrameworkCorePSQL/Jedster.Plugins.EntityFrameworkCorePSQL.csproj"
+              "/Users/simon.tumanov-ext/fatec/jedster/Jedster.Plugins/Jedster.Plugins.EntityFrameworkCorePSQL/Jedster.Plugins.EntityFrameworkCorePSQL.csproj": {
+                "projectPath": "/Users/simon.tumanov-ext/fatec/jedster/Jedster.Plugins/Jedster.Plugins.EntityFrameworkCorePSQL/Jedster.Plugins.EntityFrameworkCorePSQL.csproj"
               },
-              "/home/Noodle/Fatec/Jedster/Jedster.Plugins/Jedster.Plugins.InMemory/Jedster.Plugins.InMemory.csproj": {
-                "projectPath": "/home/Noodle/Fatec/Jedster/Jedster.Plugins/Jedster.Plugins.InMemory/Jedster.Plugins.InMemory.csproj"
+              "/Users/simon.tumanov-ext/fatec/jedster/Jedster.Plugins/Jedster.Plugins.InMemory/Jedster.Plugins.InMemory.csproj": {
+                "projectPath": "/Users/simon.tumanov-ext/fatec/jedster/Jedster.Plugins/Jedster.Plugins.InMemory/Jedster.Plugins.InMemory.csproj"
               },
-              "/home/Noodle/Fatec/Jedster/Jedster.UseCases/Jedster.UseCases.csproj": {
-                "projectPath": "/home/Noodle/Fatec/Jedster/Jedster.UseCases/Jedster.UseCases.csproj"
+              "/Users/simon.tumanov-ext/fatec/jedster/Jedster.UseCases/Jedster.UseCases.csproj": {
+                "projectPath": "/Users/simon.tumanov-ext/fatec/jedster/Jedster.UseCases/Jedster.UseCases.csproj"
               }
             }
           }
@@ -1640,7 +1645,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/home/Noodle/.dotnet/sdk/11.0.100/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/11.0.100/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.AspNetCore": "(,11.0.32767]",
             "Microsoft.AspNetCore.Antiforgery": "(,11.0.32767]",

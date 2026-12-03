@@ -4851,24 +4851,25 @@
     ]
   },
   "packageFolders": {
-    "/home/Noodle/.nuget/packages/": {}
+    "/Users/simon.tumanov-ext/.nuget/packages/": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/home/Noodle/Fatec/Jedster/Jedster.WebApp/Jedster.WebApp.csproj",
+      "projectUniqueName": "/Users/simon.tumanov-ext/fatec/jedster/Jedster.WebApp/Jedster.WebApp.csproj",
       "projectName": "Jedster.WebApp",
-      "projectPath": "/home/Noodle/Fatec/Jedster/Jedster.WebApp/Jedster.WebApp.csproj",
-      "packagesPath": "/home/Noodle/.nuget/packages/",
-      "outputPath": "/home/Noodle/Fatec/Jedster/Jedster.WebApp/obj/",
+      "projectPath": "/Users/simon.tumanov-ext/fatec/jedster/Jedster.WebApp/Jedster.WebApp.csproj",
+      "packagesPath": "/Users/simon.tumanov-ext/.nuget/packages/",
+      "outputPath": "/Users/simon.tumanov-ext/fatec/jedster/Jedster.WebApp/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "/home/Noodle/.nuget/NuGet/NuGet.Config"
+        "/Users/simon.tumanov-ext/.nuget/NuGet/NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net11.0"
       ],
       "sources": {
+        "/usr/local/share/dotnet/library-packs": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
@@ -4876,17 +4877,17 @@
           "framework": "net11.0",
           "targetAlias": "net11.0",
           "projectReferences": {
-            "/home/Noodle/Fatec/Jedster/Jedster.CoreBusiness/Jedster.CoreBusiness.csproj": {
-              "projectPath": "/home/Noodle/Fatec/Jedster/Jedster.CoreBusiness/Jedster.CoreBusiness.csproj"
+            "/Users/simon.tumanov-ext/fatec/jedster/Jedster.CoreBusiness/Jedster.CoreBusiness.csproj": {
+              "projectPath": "/Users/simon.tumanov-ext/fatec/jedster/Jedster.CoreBusiness/Jedster.CoreBusiness.csproj"
             },
-            "/home/Noodle/Fatec/Jedster/Jedster.Plugins/Jedster.Plugins.EntityFrameworkCorePSQL/Jedster.Plugins.EntityFrameworkCorePSQL.csproj": {
-              "projectPath": "/home/Noodle/Fatec/Jedster/Jedster.Plugins/Jedster.Plugins.EntityFrameworkCorePSQL/Jedster.Plugins.EntityFrameworkCorePSQL.csproj"
+            "/Users/simon.tumanov-ext/fatec/jedster/Jedster.Plugins/Jedster.Plugins.EntityFrameworkCorePSQL/Jedster.Plugins.EntityFrameworkCorePSQL.csproj": {
+              "projectPath": "/Users/simon.tumanov-ext/fatec/jedster/Jedster.Plugins/Jedster.Plugins.EntityFrameworkCorePSQL/Jedster.Plugins.EntityFrameworkCorePSQL.csproj"
             },
-            "/home/Noodle/Fatec/Jedster/Jedster.Plugins/Jedster.Plugins.InMemory/Jedster.Plugins.InMemory.csproj": {
-              "projectPath": "/home/Noodle/Fatec/Jedster/Jedster.Plugins/Jedster.Plugins.InMemory/Jedster.Plugins.InMemory.csproj"
+            "/Users/simon.tumanov-ext/fatec/jedster/Jedster.Plugins/Jedster.Plugins.InMemory/Jedster.Plugins.InMemory.csproj": {
+              "projectPath": "/Users/simon.tumanov-ext/fatec/jedster/Jedster.Plugins/Jedster.Plugins.InMemory/Jedster.Plugins.InMemory.csproj"
             },
-            "/home/Noodle/Fatec/Jedster/Jedster.UseCases/Jedster.UseCases.csproj": {
-              "projectPath": "/home/Noodle/Fatec/Jedster/Jedster.UseCases/Jedster.UseCases.csproj"
+            "/Users/simon.tumanov-ext/fatec/jedster/Jedster.UseCases/Jedster.UseCases.csproj": {
+              "projectPath": "/Users/simon.tumanov-ext/fatec/jedster/Jedster.UseCases/Jedster.UseCases.csproj"
             }
           }
         }
@@ -4968,7 +4969,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "/home/Noodle/.dotnet/sdk/11.0.100/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/11.0.100/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.AspNetCore": "(,11.0.32767]",
           "Microsoft.AspNetCore.Antiforgery": "(,11.0.32767]",
@@ -5419,7 +5420,7 @@
       "code": "NU1608",
       "level": "Warning",
       "warningLevel": 1,
-      "message": "Detected package version outside of dependency constraint: Microsoft.CodeAnalysis.CSharp.Features 5.0.0 requires Microsoft.CodeAnalysis.Common (= 5.0.0) but version Microsoft.CodeAnalysis.Common 5.9.0 was resolved.",
+      "message": "Versão detectada do pacote fora da restrição de dependência: Microsoft.CodeAnalysis.CSharp.Features 5.0.0 requer Microsoft.CodeAnalysis.Common (= 5.0.0), mas a versão Microsoft.CodeAnalysis.Common 5.9.0 foi resolvida.",
       "libraryId": "Microsoft.CodeAnalysis.Common",
       "targetGraphs": [
         "net11.0"
@@ -5429,7 +5430,7 @@
       "code": "NU1608",
       "level": "Warning",
       "warningLevel": 1,
-      "message": "Detected package version outside of dependency constraint: Microsoft.CodeAnalysis.CSharp.Features 5.0.0 requires Microsoft.CodeAnalysis.CSharp (= 5.0.0) but version Microsoft.CodeAnalysis.CSharp 5.9.0 was resolved.",
+      "message": "Versão detectada do pacote fora da restrição de dependência: Microsoft.CodeAnalysis.CSharp.Features 5.0.0 requer Microsoft.CodeAnalysis.CSharp (= 5.0.0), mas a versão Microsoft.CodeAnalysis.CSharp 5.9.0 foi resolvida.",
       "libraryId": "Microsoft.CodeAnalysis.CSharp",
       "targetGraphs": [
         "net11.0"
@@ -5439,7 +5440,7 @@
       "code": "NU1608",
       "level": "Warning",
       "warningLevel": 1,
-      "message": "Detected package version outside of dependency constraint: Microsoft.CodeAnalysis.CSharp.Features 5.0.0 requires Microsoft.CodeAnalysis.Workspaces.Common (= 5.0.0) but version Microsoft.CodeAnalysis.Workspaces.Common 5.9.0 was resolved.",
+      "message": "Versão detectada do pacote fora da restrição de dependência: Microsoft.CodeAnalysis.CSharp.Features 5.0.0 requer Microsoft.CodeAnalysis.Workspaces.Common (= 5.0.0), mas a versão Microsoft.CodeAnalysis.Workspaces.Common 5.9.0 foi resolvida.",
       "libraryId": "Microsoft.CodeAnalysis.Workspaces.Common",
       "targetGraphs": [
         "net11.0"
@@ -5449,7 +5450,7 @@
       "code": "NU1608",
       "level": "Warning",
       "warningLevel": 1,
-      "message": "Detected package version outside of dependency constraint: Microsoft.CodeAnalysis.CSharp.Features 5.0.0 requires Microsoft.CodeAnalysis.CSharp.Workspaces (= 5.0.0) but version Microsoft.CodeAnalysis.CSharp.Workspaces 5.9.0 was resolved.",
+      "message": "Versão detectada do pacote fora da restrição de dependência: Microsoft.CodeAnalysis.CSharp.Features 5.0.0 requer Microsoft.CodeAnalysis.CSharp.Workspaces (= 5.0.0), mas a versão Microsoft.CodeAnalysis.CSharp.Workspaces 5.9.0 foi resolvida.",
       "libraryId": "Microsoft.CodeAnalysis.CSharp.Workspaces",
       "targetGraphs": [
         "net11.0"
@@ -5459,7 +5460,7 @@
       "code": "NU1608",
       "level": "Warning",
       "warningLevel": 1,
-      "message": "Detected package version outside of dependency constraint: Microsoft.CodeAnalysis.Features 5.0.0 requires Microsoft.CodeAnalysis.Common (= 5.0.0) but version Microsoft.CodeAnalysis.Common 5.9.0 was resolved.",
+      "message": "Versão detectada do pacote fora da restrição de dependência: Microsoft.CodeAnalysis.Features 5.0.0 requer Microsoft.CodeAnalysis.Common (= 5.0.0), mas a versão Microsoft.CodeAnalysis.Common 5.9.0 foi resolvida.",
       "libraryId": "Microsoft.CodeAnalysis.Common",
       "targetGraphs": [
         "net11.0"
@@ -5469,7 +5470,7 @@
       "code": "NU1608",
       "level": "Warning",
       "warningLevel": 1,
-      "message": "Detected package version outside of dependency constraint: Microsoft.CodeAnalysis.Features 5.0.0 requires Microsoft.CodeAnalysis.Workspaces.Common (= 5.0.0) but version Microsoft.CodeAnalysis.Workspaces.Common 5.9.0 was resolved.",
+      "message": "Versão detectada do pacote fora da restrição de dependência: Microsoft.CodeAnalysis.Features 5.0.0 requer Microsoft.CodeAnalysis.Workspaces.Common (= 5.0.0), mas a versão Microsoft.CodeAnalysis.Workspaces.Common 5.9.0 foi resolvida.",
       "libraryId": "Microsoft.CodeAnalysis.Workspaces.Common",
       "targetGraphs": [
         "net11.0"
@@ -5479,7 +5480,7 @@
       "code": "NU1608",
       "level": "Warning",
       "warningLevel": 1,
-      "message": "Detected package version outside of dependency constraint: Microsoft.CodeAnalysis.Scripting.Common 5.0.0 requires Microsoft.CodeAnalysis.Common (= 5.0.0) but version Microsoft.CodeAnalysis.Common 5.9.0 was resolved.",
+      "message": "Versão detectada do pacote fora da restrição de dependência: Microsoft.CodeAnalysis.Scripting.Common 5.0.0 requer Microsoft.CodeAnalysis.Common (= 5.0.0), mas a versão Microsoft.CodeAnalysis.Common 5.9.0 foi resolvida.",
       "libraryId": "Microsoft.CodeAnalysis.Common",
       "targetGraphs": [
         "net11.0"
