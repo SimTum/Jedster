@@ -17,7 +17,6 @@
           "Microsoft.EntityFrameworkCore.Design": "11.0.0",
           "Microsoft.EntityFrameworkCore.SqlServer": "11.0.0",
           "Microsoft.EntityFrameworkCore.Tools": "11.0.0",
-          "Microsoft.VisualStudio.Web.CodeGeneration.Design": "11.0.0-preview.1.26230.3",
           "MudBlazor": "9.14.0",
           "Npgsql.EntityFrameworkCore.PostgreSQL": "11.0.0"
         },
@@ -55,37 +54,12 @@
           }
         }
       },
-      "Microsoft.AspNetCore.Razor.Language/6.0.24": {
-        "runtime": {
-          "lib/netstandard2.0/Microsoft.AspNetCore.Razor.Language.dll": {
-            "assemblyVersion": "6.0.24.0",
-            "fileVersion": "6.0.2423.51812",
-            "localPath": "Microsoft.AspNetCore.Razor.Language.dll"
-          }
-        }
-      },
       "Microsoft.Bcl.Cryptography/9.0.18": {
         "runtime": {
           "lib/net9.0/Microsoft.Bcl.Cryptography.dll": {
             "assemblyVersion": "9.0.0.18",
             "fileVersion": "9.0.1826.31522",
             "localPath": "Microsoft.Bcl.Cryptography.dll"
-          }
-        }
-      },
-      "Microsoft.Build/18.3.3": {
-        "dependencies": {
-          "Microsoft.Build.Framework": "18.9.6",
-          "Microsoft.NET.StringTools": "18.9.6",
-          "System.Configuration.ConfigurationManager": "9.0.18",
-          "System.Reflection.MetadataLoadContext": "9.0.11",
-          "System.Security.Cryptography.ProtectedData": "9.0.18"
-        },
-        "runtime": {
-          "lib/net10.0/Microsoft.Build.dll": {
-            "assemblyVersion": "15.1.0.0",
-            "fileVersion": "18.3.3.11205",
-            "localPath": "Microsoft.Build.dll"
           }
         }
       },
@@ -230,82 +204,6 @@
           }
         }
       },
-      "Microsoft.CodeAnalysis.CSharp.Features/5.0.0": {
-        "dependencies": {
-          "Humanizer.Core": "3.0.10",
-          "Microsoft.CodeAnalysis.CSharp": "5.9.0",
-          "Microsoft.CodeAnalysis.CSharp.Workspaces": "5.9.0",
-          "Microsoft.CodeAnalysis.Common": "5.9.0",
-          "Microsoft.CodeAnalysis.Elfie": "1.0.0",
-          "Microsoft.CodeAnalysis.Features": "5.0.0",
-          "Microsoft.CodeAnalysis.Workspaces.Common": "5.9.0",
-          "Microsoft.DiaSymReader": "2.0.0",
-          "System.Composition": "10.0.1",
-          "System.Configuration.ConfigurationManager": "9.0.18",
-          "System.Security.Cryptography.ProtectedData": "9.0.18"
-        },
-        "runtime": {
-          "lib/net9.0/Microsoft.CodeAnalysis.CSharp.Features.dll": {
-            "assemblyVersion": "5.0.0.0",
-            "fileVersion": "5.0.25.56712",
-            "localPath": "Microsoft.CodeAnalysis.CSharp.Features.dll"
-          }
-        },
-        "resources": {
-          "lib/net9.0/cs/Microsoft.CodeAnalysis.CSharp.Features.resources.dll": {
-            "locale": "cs",
-            "localPath": "cs/Microsoft.CodeAnalysis.CSharp.Features.resources.dll"
-          },
-          "lib/net9.0/de/Microsoft.CodeAnalysis.CSharp.Features.resources.dll": {
-            "locale": "de",
-            "localPath": "de/Microsoft.CodeAnalysis.CSharp.Features.resources.dll"
-          },
-          "lib/net9.0/es/Microsoft.CodeAnalysis.CSharp.Features.resources.dll": {
-            "locale": "es",
-            "localPath": "es/Microsoft.CodeAnalysis.CSharp.Features.resources.dll"
-          },
-          "lib/net9.0/fr/Microsoft.CodeAnalysis.CSharp.Features.resources.dll": {
-            "locale": "fr",
-            "localPath": "fr/Microsoft.CodeAnalysis.CSharp.Features.resources.dll"
-          },
-          "lib/net9.0/it/Microsoft.CodeAnalysis.CSharp.Features.resources.dll": {
-            "locale": "it",
-            "localPath": "it/Microsoft.CodeAnalysis.CSharp.Features.resources.dll"
-          },
-          "lib/net9.0/ja/Microsoft.CodeAnalysis.CSharp.Features.resources.dll": {
-            "locale": "ja",
-            "localPath": "ja/Microsoft.CodeAnalysis.CSharp.Features.resources.dll"
-          },
-          "lib/net9.0/ko/Microsoft.CodeAnalysis.CSharp.Features.resources.dll": {
-            "locale": "ko",
-            "localPath": "ko/Microsoft.CodeAnalysis.CSharp.Features.resources.dll"
-          },
-          "lib/net9.0/pl/Microsoft.CodeAnalysis.CSharp.Features.resources.dll": {
-            "locale": "pl",
-            "localPath": "pl/Microsoft.CodeAnalysis.CSharp.Features.resources.dll"
-          },
-          "lib/net9.0/pt-BR/Microsoft.CodeAnalysis.CSharp.Features.resources.dll": {
-            "locale": "pt-BR",
-            "localPath": "pt-BR/Microsoft.CodeAnalysis.CSharp.Features.resources.dll"
-          },
-          "lib/net9.0/ru/Microsoft.CodeAnalysis.CSharp.Features.resources.dll": {
-            "locale": "ru",
-            "localPath": "ru/Microsoft.CodeAnalysis.CSharp.Features.resources.dll"
-          },
-          "lib/net9.0/tr/Microsoft.CodeAnalysis.CSharp.Features.resources.dll": {
-            "locale": "tr",
-            "localPath": "tr/Microsoft.CodeAnalysis.CSharp.Features.resources.dll"
-          },
-          "lib/net9.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.Features.resources.dll": {
-            "locale": "zh-Hans",
-            "localPath": "zh-Hans/Microsoft.CodeAnalysis.CSharp.Features.resources.dll"
-          },
-          "lib/net9.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.Features.resources.dll": {
-            "locale": "zh-Hant",
-            "localPath": "zh-Hant/Microsoft.CodeAnalysis.CSharp.Features.resources.dll"
-          }
-        }
-      },
       "Microsoft.CodeAnalysis.CSharp.Workspaces/5.9.0": {
         "dependencies": {
           "Humanizer.Core": "3.0.10",
@@ -373,172 +271,6 @@
           "lib/net10.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll": {
             "locale": "zh-Hant",
             "localPath": "zh-Hant/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll"
-          }
-        }
-      },
-      "Microsoft.CodeAnalysis.Elfie/1.0.0": {
-        "dependencies": {
-          "System.Configuration.ConfigurationManager": "9.0.18"
-        },
-        "runtime": {
-          "lib/netstandard2.0/Microsoft.CodeAnalysis.Elfie.dll": {
-            "assemblyVersion": "1.0.0.0",
-            "fileVersion": "1.0.0.16",
-            "localPath": "Microsoft.CodeAnalysis.Elfie.dll"
-          }
-        }
-      },
-      "Microsoft.CodeAnalysis.Features/5.0.0": {
-        "dependencies": {
-          "Humanizer.Core": "3.0.10",
-          "Microsoft.CodeAnalysis.Common": "5.9.0",
-          "Microsoft.CodeAnalysis.Elfie": "1.0.0",
-          "Microsoft.CodeAnalysis.Scripting.Common": "5.0.0",
-          "Microsoft.CodeAnalysis.Workspaces.Common": "5.9.0",
-          "Microsoft.DiaSymReader": "2.0.0",
-          "System.Composition": "10.0.1",
-          "System.Configuration.ConfigurationManager": "9.0.18",
-          "System.Security.Cryptography.ProtectedData": "9.0.18"
-        },
-        "runtime": {
-          "lib/net9.0/Microsoft.CodeAnalysis.Features.dll": {
-            "assemblyVersion": "5.0.0.0",
-            "fileVersion": "5.0.25.56712",
-            "localPath": "Microsoft.CodeAnalysis.Features.dll"
-          }
-        },
-        "resources": {
-          "lib/net9.0/cs/Microsoft.CodeAnalysis.Features.resources.dll": {
-            "locale": "cs",
-            "localPath": "cs/Microsoft.CodeAnalysis.Features.resources.dll"
-          },
-          "lib/net9.0/de/Microsoft.CodeAnalysis.Features.resources.dll": {
-            "locale": "de",
-            "localPath": "de/Microsoft.CodeAnalysis.Features.resources.dll"
-          },
-          "lib/net9.0/es/Microsoft.CodeAnalysis.Features.resources.dll": {
-            "locale": "es",
-            "localPath": "es/Microsoft.CodeAnalysis.Features.resources.dll"
-          },
-          "lib/net9.0/fr/Microsoft.CodeAnalysis.Features.resources.dll": {
-            "locale": "fr",
-            "localPath": "fr/Microsoft.CodeAnalysis.Features.resources.dll"
-          },
-          "lib/net9.0/it/Microsoft.CodeAnalysis.Features.resources.dll": {
-            "locale": "it",
-            "localPath": "it/Microsoft.CodeAnalysis.Features.resources.dll"
-          },
-          "lib/net9.0/ja/Microsoft.CodeAnalysis.Features.resources.dll": {
-            "locale": "ja",
-            "localPath": "ja/Microsoft.CodeAnalysis.Features.resources.dll"
-          },
-          "lib/net9.0/ko/Microsoft.CodeAnalysis.Features.resources.dll": {
-            "locale": "ko",
-            "localPath": "ko/Microsoft.CodeAnalysis.Features.resources.dll"
-          },
-          "lib/net9.0/pl/Microsoft.CodeAnalysis.Features.resources.dll": {
-            "locale": "pl",
-            "localPath": "pl/Microsoft.CodeAnalysis.Features.resources.dll"
-          },
-          "lib/net9.0/pt-BR/Microsoft.CodeAnalysis.Features.resources.dll": {
-            "locale": "pt-BR",
-            "localPath": "pt-BR/Microsoft.CodeAnalysis.Features.resources.dll"
-          },
-          "lib/net9.0/ru/Microsoft.CodeAnalysis.Features.resources.dll": {
-            "locale": "ru",
-            "localPath": "ru/Microsoft.CodeAnalysis.Features.resources.dll"
-          },
-          "lib/net9.0/tr/Microsoft.CodeAnalysis.Features.resources.dll": {
-            "locale": "tr",
-            "localPath": "tr/Microsoft.CodeAnalysis.Features.resources.dll"
-          },
-          "lib/net9.0/zh-Hans/Microsoft.CodeAnalysis.Features.resources.dll": {
-            "locale": "zh-Hans",
-            "localPath": "zh-Hans/Microsoft.CodeAnalysis.Features.resources.dll"
-          },
-          "lib/net9.0/zh-Hant/Microsoft.CodeAnalysis.Features.resources.dll": {
-            "locale": "zh-Hant",
-            "localPath": "zh-Hant/Microsoft.CodeAnalysis.Features.resources.dll"
-          }
-        }
-      },
-      "Microsoft.CodeAnalysis.Razor/6.0.24": {
-        "dependencies": {
-          "Microsoft.AspNetCore.Razor.Language": "6.0.24",
-          "Microsoft.CodeAnalysis.CSharp": "5.9.0",
-          "Microsoft.CodeAnalysis.Common": "5.9.0"
-        },
-        "runtime": {
-          "lib/netstandard2.0/Microsoft.CodeAnalysis.Razor.dll": {
-            "assemblyVersion": "6.0.24.0",
-            "fileVersion": "6.0.2423.51812",
-            "localPath": "Microsoft.CodeAnalysis.Razor.dll"
-          }
-        }
-      },
-      "Microsoft.CodeAnalysis.Scripting.Common/5.0.0": {
-        "dependencies": {
-          "Microsoft.CodeAnalysis.Common": "5.9.0"
-        },
-        "runtime": {
-          "lib/net9.0/Microsoft.CodeAnalysis.Scripting.dll": {
-            "assemblyVersion": "5.0.0.0",
-            "fileVersion": "5.0.25.56712",
-            "localPath": "Microsoft.CodeAnalysis.Scripting.dll"
-          }
-        },
-        "resources": {
-          "lib/net9.0/cs/Microsoft.CodeAnalysis.Scripting.resources.dll": {
-            "locale": "cs",
-            "localPath": "cs/Microsoft.CodeAnalysis.Scripting.resources.dll"
-          },
-          "lib/net9.0/de/Microsoft.CodeAnalysis.Scripting.resources.dll": {
-            "locale": "de",
-            "localPath": "de/Microsoft.CodeAnalysis.Scripting.resources.dll"
-          },
-          "lib/net9.0/es/Microsoft.CodeAnalysis.Scripting.resources.dll": {
-            "locale": "es",
-            "localPath": "es/Microsoft.CodeAnalysis.Scripting.resources.dll"
-          },
-          "lib/net9.0/fr/Microsoft.CodeAnalysis.Scripting.resources.dll": {
-            "locale": "fr",
-            "localPath": "fr/Microsoft.CodeAnalysis.Scripting.resources.dll"
-          },
-          "lib/net9.0/it/Microsoft.CodeAnalysis.Scripting.resources.dll": {
-            "locale": "it",
-            "localPath": "it/Microsoft.CodeAnalysis.Scripting.resources.dll"
-          },
-          "lib/net9.0/ja/Microsoft.CodeAnalysis.Scripting.resources.dll": {
-            "locale": "ja",
-            "localPath": "ja/Microsoft.CodeAnalysis.Scripting.resources.dll"
-          },
-          "lib/net9.0/ko/Microsoft.CodeAnalysis.Scripting.resources.dll": {
-            "locale": "ko",
-            "localPath": "ko/Microsoft.CodeAnalysis.Scripting.resources.dll"
-          },
-          "lib/net9.0/pl/Microsoft.CodeAnalysis.Scripting.resources.dll": {
-            "locale": "pl",
-            "localPath": "pl/Microsoft.CodeAnalysis.Scripting.resources.dll"
-          },
-          "lib/net9.0/pt-BR/Microsoft.CodeAnalysis.Scripting.resources.dll": {
-            "locale": "pt-BR",
-            "localPath": "pt-BR/Microsoft.CodeAnalysis.Scripting.resources.dll"
-          },
-          "lib/net9.0/ru/Microsoft.CodeAnalysis.Scripting.resources.dll": {
-            "locale": "ru",
-            "localPath": "ru/Microsoft.CodeAnalysis.Scripting.resources.dll"
-          },
-          "lib/net9.0/tr/Microsoft.CodeAnalysis.Scripting.resources.dll": {
-            "locale": "tr",
-            "localPath": "tr/Microsoft.CodeAnalysis.Scripting.resources.dll"
-          },
-          "lib/net9.0/zh-Hans/Microsoft.CodeAnalysis.Scripting.resources.dll": {
-            "locale": "zh-Hans",
-            "localPath": "zh-Hans/Microsoft.CodeAnalysis.Scripting.resources.dll"
-          },
-          "lib/net9.0/zh-Hant/Microsoft.CodeAnalysis.Scripting.resources.dll": {
-            "locale": "zh-Hant",
-            "localPath": "zh-Hant/Microsoft.CodeAnalysis.Scripting.resources.dll"
           }
         }
       },
@@ -822,39 +554,6 @@
           }
         }
       },
-      "Microsoft.DiaSymReader/2.0.0": {
-        "runtime": {
-          "lib/netstandard2.0/Microsoft.DiaSymReader.dll": {
-            "assemblyVersion": "2.0.0.0",
-            "fileVersion": "2.0.23.22804",
-            "localPath": "Microsoft.DiaSymReader.dll"
-          }
-        }
-      },
-      "Microsoft.DotNet.Scaffolding.Shared/11.0.0-preview.1.26230.3": {
-        "dependencies": {
-          "Humanizer.Core": "3.0.10",
-          "Microsoft.CodeAnalysis.CSharp": "5.9.0",
-          "Microsoft.CodeAnalysis.CSharp.Features": "5.0.0",
-          "Microsoft.CodeAnalysis.CSharp.Workspaces": "5.9.0",
-          "Microsoft.CodeAnalysis.Common": "5.9.0",
-          "Microsoft.CodeAnalysis.Features": "5.0.0",
-          "Microsoft.CodeAnalysis.Workspaces.Common": "5.9.0",
-          "Microsoft.Extensions.DependencyModel": "11.0.0",
-          "Mono.TextTemplating": "3.0.0",
-          "Newtonsoft.Json": "13.0.3",
-          "NuGet.Packaging": "7.3.1",
-          "NuGet.ProjectModel": "7.3.1",
-          "System.Security.Cryptography.ProtectedData": "9.0.18"
-        },
-        "runtime": {
-          "lib/net11.0/Microsoft.DotNet.Scaffolding.Shared.dll": {
-            "assemblyVersion": "11.0.0.0",
-            "fileVersion": "11.0.26.23003",
-            "localPath": "Microsoft.DotNet.Scaffolding.Shared.dll"
-          }
-        }
-      },
       "Microsoft.EntityFrameworkCore/11.0.0": {
         "dependencies": {
           "Microsoft.EntityFrameworkCore.Abstractions": "11.0.0"
@@ -1035,102 +734,6 @@
           }
         }
       },
-      "Microsoft.VisualStudio.Web.CodeGeneration/11.0.0-preview.1.26230.3": {
-        "dependencies": {
-          "Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore": "11.0.0-preview.1.26230.3"
-        },
-        "runtime": {
-          "lib/net11.0/Microsoft.VisualStudio.Web.CodeGeneration.dll": {
-            "assemblyVersion": "11.0.0.0",
-            "fileVersion": "11.0.26.23003",
-            "localPath": "Microsoft.VisualStudio.Web.CodeGeneration.dll"
-          }
-        }
-      },
-      "Microsoft.VisualStudio.Web.CodeGeneration.Core/11.0.0-preview.1.26230.3": {
-        "dependencies": {
-          "Microsoft.VisualStudio.Web.CodeGeneration.Templating": "11.0.0-preview.1.26230.3",
-          "Newtonsoft.Json": "13.0.3"
-        },
-        "runtime": {
-          "lib/net11.0/Microsoft.VisualStudio.Web.CodeGeneration.Core.dll": {
-            "assemblyVersion": "11.0.0.0",
-            "fileVersion": "11.0.26.23003",
-            "localPath": "Microsoft.VisualStudio.Web.CodeGeneration.Core.dll"
-          }
-        }
-      },
-      "Microsoft.VisualStudio.Web.CodeGeneration.Design/11.0.0-preview.1.26230.3": {
-        "dependencies": {
-          "Microsoft.DotNet.Scaffolding.Shared": "11.0.0-preview.1.26230.3",
-          "Microsoft.VisualStudio.Web.CodeGenerators.Mvc": "11.0.0-preview.1.26230.3"
-        },
-        "runtime": {
-          "lib/net11.0/dotnet-aspnet-codegenerator-design.dll": {
-            "assemblyVersion": "11.0.0.0",
-            "fileVersion": "11.0.26.23003",
-            "localPath": "dotnet-aspnet-codegenerator-design.dll"
-          }
-        }
-      },
-      "Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore/11.0.0-preview.1.26230.3": {
-        "dependencies": {
-          "Microsoft.DotNet.Scaffolding.Shared": "11.0.0-preview.1.26230.3",
-          "Microsoft.EntityFrameworkCore.Design": "11.0.0",
-          "Microsoft.VisualStudio.Web.CodeGeneration.Core": "11.0.0-preview.1.26230.3"
-        },
-        "runtime": {
-          "lib/net11.0/Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll": {
-            "assemblyVersion": "11.0.0.0",
-            "fileVersion": "11.0.26.23003",
-            "localPath": "Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll"
-          }
-        }
-      },
-      "Microsoft.VisualStudio.Web.CodeGeneration.Templating/11.0.0-preview.1.26230.3": {
-        "dependencies": {
-          "Microsoft.AspNetCore.Razor.Language": "6.0.24",
-          "Microsoft.CodeAnalysis.CSharp": "5.9.0",
-          "Microsoft.CodeAnalysis.Razor": "6.0.24",
-          "Microsoft.VisualStudio.Web.CodeGeneration.Utils": "11.0.0-preview.1.26230.3"
-        },
-        "runtime": {
-          "lib/net11.0/Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll": {
-            "assemblyVersion": "11.0.0.0",
-            "fileVersion": "11.0.26.23003",
-            "localPath": "Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll"
-          }
-        }
-      },
-      "Microsoft.VisualStudio.Web.CodeGeneration.Utils/11.0.0-preview.1.26230.3": {
-        "dependencies": {
-          "Microsoft.Build": "18.3.3",
-          "Microsoft.CodeAnalysis.CSharp.Workspaces": "5.9.0",
-          "Microsoft.CodeAnalysis.Workspaces.MSBuild": "5.9.0",
-          "Microsoft.DotNet.Scaffolding.Shared": "11.0.0-preview.1.26230.3",
-          "Newtonsoft.Json": "13.0.3"
-        },
-        "runtime": {
-          "lib/net11.0/Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll": {
-            "assemblyVersion": "11.0.0.0",
-            "fileVersion": "11.0.26.23003",
-            "localPath": "Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll"
-          }
-        }
-      },
-      "Microsoft.VisualStudio.Web.CodeGenerators.Mvc/11.0.0-preview.1.26230.3": {
-        "dependencies": {
-          "Microsoft.DotNet.Scaffolding.Shared": "11.0.0-preview.1.26230.3",
-          "Microsoft.VisualStudio.Web.CodeGeneration": "11.0.0-preview.1.26230.3"
-        },
-        "runtime": {
-          "lib/net11.0/Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll": {
-            "assemblyVersion": "11.0.0.0",
-            "fileVersion": "11.0.26.23003",
-            "localPath": "Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll"
-          }
-        }
-      },
       "Mono.TextTemplating/3.0.0": {
         "dependencies": {
           "System.CodeDom": "6.0.0"
@@ -1149,15 +752,6 @@
             "assemblyVersion": "9.14.0.0",
             "fileVersion": "9.14.0.0",
             "localPath": "MudBlazor.dll"
-          }
-        }
-      },
-      "Newtonsoft.Json/13.0.3": {
-        "runtime": {
-          "lib/net6.0/Newtonsoft.Json.dll": {
-            "assemblyVersion": "13.0.0.0",
-            "fileVersion": "13.0.3.27908",
-            "localPath": "Newtonsoft.Json.dll"
           }
         }
       },
@@ -1181,114 +775,6 @@
             "assemblyVersion": "11.0.0.0",
             "fileVersion": "11.0.0.0",
             "localPath": "Npgsql.EntityFrameworkCore.PostgreSQL.dll"
-          }
-        }
-      },
-      "NuGet.Common/7.3.1": {
-        "dependencies": {
-          "NuGet.Frameworks": "7.3.1"
-        },
-        "runtime": {
-          "lib/net8.0/NuGet.Common.dll": {
-            "assemblyVersion": "7.3.1.0",
-            "fileVersion": "7.3.1.1",
-            "localPath": "NuGet.Common.dll"
-          }
-        }
-      },
-      "NuGet.Configuration/7.3.1": {
-        "dependencies": {
-          "NuGet.Common": "7.3.1",
-          "System.Security.Cryptography.ProtectedData": "9.0.18"
-        },
-        "runtime": {
-          "lib/net8.0/NuGet.Configuration.dll": {
-            "assemblyVersion": "7.3.1.0",
-            "fileVersion": "7.3.1.1",
-            "localPath": "NuGet.Configuration.dll"
-          }
-        }
-      },
-      "NuGet.DependencyResolver.Core/7.3.1": {
-        "dependencies": {
-          "NuGet.Configuration": "7.3.1",
-          "NuGet.LibraryModel": "7.3.1",
-          "NuGet.Protocol": "7.3.1"
-        },
-        "runtime": {
-          "lib/net8.0/NuGet.DependencyResolver.Core.dll": {
-            "assemblyVersion": "7.3.1.0",
-            "fileVersion": "7.3.1.1",
-            "localPath": "NuGet.DependencyResolver.Core.dll"
-          }
-        }
-      },
-      "NuGet.Frameworks/7.3.1": {
-        "runtime": {
-          "lib/net8.0/NuGet.Frameworks.dll": {
-            "assemblyVersion": "7.3.1.0",
-            "fileVersion": "7.3.1.1",
-            "localPath": "NuGet.Frameworks.dll"
-          }
-        }
-      },
-      "NuGet.LibraryModel/7.3.1": {
-        "dependencies": {
-          "NuGet.Common": "7.3.1",
-          "NuGet.Versioning": "7.3.1"
-        },
-        "runtime": {
-          "lib/net8.0/NuGet.LibraryModel.dll": {
-            "assemblyVersion": "7.3.1.0",
-            "fileVersion": "7.3.1.1",
-            "localPath": "NuGet.LibraryModel.dll"
-          }
-        }
-      },
-      "NuGet.Packaging/7.3.1": {
-        "dependencies": {
-          "Newtonsoft.Json": "13.0.3",
-          "NuGet.Configuration": "7.3.1",
-          "NuGet.Versioning": "7.3.1"
-        },
-        "runtime": {
-          "lib/net8.0/NuGet.Packaging.dll": {
-            "assemblyVersion": "7.3.1.0",
-            "fileVersion": "7.3.1.1",
-            "localPath": "NuGet.Packaging.dll"
-          }
-        }
-      },
-      "NuGet.ProjectModel/7.3.1": {
-        "dependencies": {
-          "NuGet.DependencyResolver.Core": "7.3.1"
-        },
-        "runtime": {
-          "lib/net8.0/NuGet.ProjectModel.dll": {
-            "assemblyVersion": "7.3.1.0",
-            "fileVersion": "7.3.1.1",
-            "localPath": "NuGet.ProjectModel.dll"
-          }
-        }
-      },
-      "NuGet.Protocol/7.3.1": {
-        "dependencies": {
-          "NuGet.Packaging": "7.3.1"
-        },
-        "runtime": {
-          "lib/net8.0/NuGet.Protocol.dll": {
-            "assemblyVersion": "7.3.1.0",
-            "fileVersion": "7.3.1.1",
-            "localPath": "NuGet.Protocol.dll"
-          }
-        }
-      },
-      "NuGet.Versioning/7.3.1": {
-        "runtime": {
-          "lib/net8.0/NuGet.Versioning.dll": {
-            "assemblyVersion": "7.3.1.0",
-            "fileVersion": "7.3.1.1",
-            "localPath": "NuGet.Versioning.dll"
           }
         }
       },
@@ -1391,15 +877,6 @@
           }
         }
       },
-      "System.Reflection.MetadataLoadContext/9.0.11": {
-        "runtime": {
-          "lib/net9.0/System.Reflection.MetadataLoadContext.dll": {
-            "assemblyVersion": "9.0.0.11",
-            "fileVersion": "9.0.1125.51716",
-            "localPath": "System.Reflection.MetadataLoadContext.dll"
-          }
-        }
-      },
       "System.Security.Cryptography.ProtectedData/9.0.18": {
         "runtime": {
           "lib/net9.0/System.Security.Cryptography.ProtectedData.dll": {
@@ -1482,26 +959,12 @@
       "path": "microsoft.aspnetcore.identity.ui/11.0.0",
       "hashPath": "microsoft.aspnetcore.identity.ui.11.0.0.nupkg.sha512"
     },
-    "Microsoft.AspNetCore.Razor.Language/6.0.24": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-kBL6ljTREp/3fk8EKN27mrPy3WTqWUjiqCkKFlCKHUKRO3/9rAasKizX3vPWy4ZTcNsIPmVWUHwjDFmiW4MyNA==",
-      "path": "microsoft.aspnetcore.razor.language/6.0.24",
-      "hashPath": "microsoft.aspnetcore.razor.language.6.0.24.nupkg.sha512"
-    },
     "Microsoft.Bcl.Cryptography/9.0.18": {
       "type": "package",
       "serviceable": true,
       "sha512": "sha512-42XcqOGj0jTNW6FphUEuhNLCdVQsYbYCf2pPlkWdz1uDyxxirpcxyjg7pWIBgPCjzk6rv/irgLya/2tDJKIpYg==",
       "path": "microsoft.bcl.cryptography/9.0.18",
       "hashPath": "microsoft.bcl.cryptography.9.0.18.nupkg.sha512"
-    },
-    "Microsoft.Build/18.3.3": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-dWef7lQgBMVARPJUJoJp83Ry4A3L0Idvz+W4fpzMQ2y2Y6R4UAisMRk5eihhgZWM9Kf81KhfX6akcfgysqML6w==",
-      "path": "microsoft.build/18.3.3",
-      "hashPath": "microsoft.build.18.3.3.nupkg.sha512"
     },
     "Microsoft.Build.Framework/18.9.6": {
       "type": "package",
@@ -1524,47 +987,12 @@
       "path": "microsoft.codeanalysis.csharp/5.9.0",
       "hashPath": "microsoft.codeanalysis.csharp.5.9.0.nupkg.sha512"
     },
-    "Microsoft.CodeAnalysis.CSharp.Features/5.0.0": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-Hbf3tvBghC+7S9+LuJXajgPVhjwdZO9+U4FPSTFuKbeLAunwpcbxZdJ+GXf7XJQ9bBJvBlzIDupHjMAgE5i1uQ==",
-      "path": "microsoft.codeanalysis.csharp.features/5.0.0",
-      "hashPath": "microsoft.codeanalysis.csharp.features.5.0.0.nupkg.sha512"
-    },
     "Microsoft.CodeAnalysis.CSharp.Workspaces/5.9.0": {
       "type": "package",
       "serviceable": true,
       "sha512": "sha512-D2zqK/k16fto0yMz0hcXMTkzOxEwMDJyA1mu/KXF9Befwz4zub3MpHQD8FeRxJtVSSsC3dQFYBw7zu7r/pfO7g==",
       "path": "microsoft.codeanalysis.csharp.workspaces/5.9.0",
       "hashPath": "microsoft.codeanalysis.csharp.workspaces.5.9.0.nupkg.sha512"
-    },
-    "Microsoft.CodeAnalysis.Elfie/1.0.0": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-r12elUp4MRjdnRfxEP+xqVSUUfG3yIJTBEJGwbfvF5oU4m0jb9HC0gFG28V/dAkYGMkRmHVi3qvrnBLQSw9X3Q==",
-      "path": "microsoft.codeanalysis.elfie/1.0.0",
-      "hashPath": "microsoft.codeanalysis.elfie.1.0.0.nupkg.sha512"
-    },
-    "Microsoft.CodeAnalysis.Features/5.0.0": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-2SFKBDQFHiqwUS4JncpuXyNDhlo8x4EHLCE6IIb22ZfPxFRd1baLP9PA9WY4xJVdmxgHOok7XngDdIY2MZ69JQ==",
-      "path": "microsoft.codeanalysis.features/5.0.0",
-      "hashPath": "microsoft.codeanalysis.features.5.0.0.nupkg.sha512"
-    },
-    "Microsoft.CodeAnalysis.Razor/6.0.24": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-xIAjR6l/1PO2ILT6/lOGYfe8OzMqfqxh1lxFuM4Exluwc2sQhJw0kS7pEyJ0DE/UMYu6Jcdc53DmjOxQUDT2Pg==",
-      "path": "microsoft.codeanalysis.razor/6.0.24",
-      "hashPath": "microsoft.codeanalysis.razor.6.0.24.nupkg.sha512"
-    },
-    "Microsoft.CodeAnalysis.Scripting.Common/5.0.0": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-XTulByMNxqXGCgMeODUoG2h4oK4/nLv1BcawRVcjv+UZHMpoaymtdaq3cJqlNrEvYEcbU48g5swJ3RhY1m3fBg==",
-      "path": "microsoft.codeanalysis.scripting.common/5.0.0",
-      "hashPath": "microsoft.codeanalysis.scripting.common.5.0.0.nupkg.sha512"
     },
     "Microsoft.CodeAnalysis.Workspaces.Common/5.9.0": {
       "type": "package",
@@ -1607,20 +1035,6 @@
       "sha512": "sha512-rWunOb6Dby0lcI82PohARcRbF+4x4wNKxnKRSHXhuwZMu8/cCS68DCfhceq4bv1gUEfoL5dWXHYnfxVvLQUN+Q==",
       "path": "microsoft.data.sqlclient.sni.runtime/7.1.0",
       "hashPath": "microsoft.data.sqlclient.sni.runtime.7.1.0.nupkg.sha512"
-    },
-    "Microsoft.DiaSymReader/2.0.0": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-QcZrCETsBJqy/vQpFtJc+jSXQ0K5sucQ6NUFbTNVHD4vfZZOwjZ/3sBzczkC4DityhD3AVO/+K/+9ioLs1AgRA==",
-      "path": "microsoft.diasymreader/2.0.0",
-      "hashPath": "microsoft.diasymreader.2.0.0.nupkg.sha512"
-    },
-    "Microsoft.DotNet.Scaffolding.Shared/11.0.0-preview.1.26230.3": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-o3PfC19EKgRkNqeNT8dVPUjSW/BDgT638w6rS2HrsA7/ZIw+cP+MCunJDWLT50PbwTO23lSFqTXqetiJxQqEzg==",
-      "path": "microsoft.dotnet.scaffolding.shared/11.0.0-preview.1.26230.3",
-      "hashPath": "microsoft.dotnet.scaffolding.shared.11.0.0-preview.1.26230.3.nupkg.sha512"
     },
     "Microsoft.EntityFrameworkCore/11.0.0": {
       "type": "package",
@@ -1734,55 +1148,6 @@
       "path": "microsoft.visualstudio.solutionpersistence/1.0.52",
       "hashPath": "microsoft.visualstudio.solutionpersistence.1.0.52.nupkg.sha512"
     },
-    "Microsoft.VisualStudio.Web.CodeGeneration/11.0.0-preview.1.26230.3": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-+n50XeAwa82evQq1xbVYohhWsSIBsVpm4QgwZHTrB7aBJ9hsHMfOGClp2KPVA7ITmU8iMo/5GISmWIJGjmQT+w==",
-      "path": "microsoft.visualstudio.web.codegeneration/11.0.0-preview.1.26230.3",
-      "hashPath": "microsoft.visualstudio.web.codegeneration.11.0.0-preview.1.26230.3.nupkg.sha512"
-    },
-    "Microsoft.VisualStudio.Web.CodeGeneration.Core/11.0.0-preview.1.26230.3": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-B3/ECuQJ+nu3N4TJEBDxLfj47h4pcU5KUYS2OLbS/cFsharnNAZlCyIjVrmcUmvTqOCiDGmY98CvJmUhI41VZg==",
-      "path": "microsoft.visualstudio.web.codegeneration.core/11.0.0-preview.1.26230.3",
-      "hashPath": "microsoft.visualstudio.web.codegeneration.core.11.0.0-preview.1.26230.3.nupkg.sha512"
-    },
-    "Microsoft.VisualStudio.Web.CodeGeneration.Design/11.0.0-preview.1.26230.3": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-2FoGbkz6jkrQFdWmWzAfL8QTJNPPzJIpU7iqS8eZsWXvNWdPSXwCYOiN4CYT4h0tP1shCHe4vmgYJYMd7CbIiw==",
-      "path": "microsoft.visualstudio.web.codegeneration.design/11.0.0-preview.1.26230.3",
-      "hashPath": "microsoft.visualstudio.web.codegeneration.design.11.0.0-preview.1.26230.3.nupkg.sha512"
-    },
-    "Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore/11.0.0-preview.1.26230.3": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-aB8pEDtMWZLJ5Zd3KBUdq2fpII0Io0gHhb+t51/QXTec+bLgl6+js82BVgC5oTQxTASu2x8aSinJ4EOpRSx3Pw==",
-      "path": "microsoft.visualstudio.web.codegeneration.entityframeworkcore/11.0.0-preview.1.26230.3",
-      "hashPath": "microsoft.visualstudio.web.codegeneration.entityframeworkcore.11.0.0-preview.1.26230.3.nupkg.sha512"
-    },
-    "Microsoft.VisualStudio.Web.CodeGeneration.Templating/11.0.0-preview.1.26230.3": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-ep2dPPt19GbIo9oPr/5lLDKQKNSuW5pxB+HRjH3VZVSFb/4DqXTQCbeyRBzMOb/MG8ujypseGIwwMUc0zNFKkg==",
-      "path": "microsoft.visualstudio.web.codegeneration.templating/11.0.0-preview.1.26230.3",
-      "hashPath": "microsoft.visualstudio.web.codegeneration.templating.11.0.0-preview.1.26230.3.nupkg.sha512"
-    },
-    "Microsoft.VisualStudio.Web.CodeGeneration.Utils/11.0.0-preview.1.26230.3": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-miTveuPyVKbiLl9HwAttpkTAPrOfBhG7aO6JBKvZr7R6C5rXNa+6f+jfcs+ULHUhw81xOvO6WOybkVBh9kzelg==",
-      "path": "microsoft.visualstudio.web.codegeneration.utils/11.0.0-preview.1.26230.3",
-      "hashPath": "microsoft.visualstudio.web.codegeneration.utils.11.0.0-preview.1.26230.3.nupkg.sha512"
-    },
-    "Microsoft.VisualStudio.Web.CodeGenerators.Mvc/11.0.0-preview.1.26230.3": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-Q+dAUCtgBlhI2Uk2F0gsfStd30VaDb7pSQ1fEM5reNDefXbWJIb45/vxk1mQ0cHbNIYowFg8IQzH06q2yFwMYw==",
-      "path": "microsoft.visualstudio.web.codegenerators.mvc/11.0.0-preview.1.26230.3",
-      "hashPath": "microsoft.visualstudio.web.codegenerators.mvc.11.0.0-preview.1.26230.3.nupkg.sha512"
-    },
     "Mono.TextTemplating/3.0.0": {
       "type": "package",
       "serviceable": true,
@@ -1797,13 +1162,6 @@
       "path": "mudblazor/9.14.0",
       "hashPath": "mudblazor.9.14.0.nupkg.sha512"
     },
-    "Newtonsoft.Json/13.0.3": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-HrC5BXdl00IP9zeV+0Z848QWPAoCr9P3bDEZguI+gkLcBKAOxix/tLEAAHC+UvDNPv4a2d18lOReHMOagPa+zQ==",
-      "path": "newtonsoft.json/13.0.3",
-      "hashPath": "newtonsoft.json.13.0.3.nupkg.sha512"
-    },
     "Npgsql/11.0.0": {
       "type": "package",
       "serviceable": true,
@@ -1817,69 +1175,6 @@
       "sha512": "sha512-qis2Q6aRq8AeHhDBqrXialkhpvCS3PgRk3pZFqE4bDFpXa0wFD51pGK95g/9wbZAS2vEJECYR0Txzt+KpfXf4w==",
       "path": "npgsql.entityframeworkcore.postgresql/11.0.0",
       "hashPath": "npgsql.entityframeworkcore.postgresql.11.0.0.nupkg.sha512"
-    },
-    "NuGet.Common/7.3.1": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-1mp7zmyAGmQfT93ELC4c+MYOrJ8Ff4ekFZRek4JSVLb/wOO/o0bsPfLmqujCsJ2Hlwc+fpq1TQEnjSEgWdt8ng==",
-      "path": "nuget.common/7.3.1",
-      "hashPath": "nuget.common.7.3.1.nupkg.sha512"
-    },
-    "NuGet.Configuration/7.3.1": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-tGxWBo47EQONOaqY+MbEWMrNjFthHgfavLM1HE0RcLyOXVCoQKBlZGV7v0hrS/rJrQKw6ZaBeHetX+ZJgS7Lxg==",
-      "path": "nuget.configuration/7.3.1",
-      "hashPath": "nuget.configuration.7.3.1.nupkg.sha512"
-    },
-    "NuGet.DependencyResolver.Core/7.3.1": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-uGvdZ5cAW3gInhg135oLPxWjJQdoIrF9CrFY05IB2n/O71hZuMtxVAN7ikDR2PK/h1jBsixF7iQpXxB4USfqKA==",
-      "path": "nuget.dependencyresolver.core/7.3.1",
-      "hashPath": "nuget.dependencyresolver.core.7.3.1.nupkg.sha512"
-    },
-    "NuGet.Frameworks/7.3.1": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-VUPAE5l/Ir4Gb3dv+v0jq0Qe4nfwxfrfiYN7QhwlGyWPXFKYXSSke1t1bV/ZYd6idtTtRDqJPM49Lt/U8NTocg==",
-      "path": "nuget.frameworks/7.3.1",
-      "hashPath": "nuget.frameworks.7.3.1.nupkg.sha512"
-    },
-    "NuGet.LibraryModel/7.3.1": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-LdE3to4vkvOFAYtR0b0CeN/kUaeQ9089lrNvhkNdNqykH32UEWTGF62+QPzUm4+VnCtTQfH/Omey8oPqr0nTPg==",
-      "path": "nuget.librarymodel/7.3.1",
-      "hashPath": "nuget.librarymodel.7.3.1.nupkg.sha512"
-    },
-    "NuGet.Packaging/7.3.1": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-5bT8uOrNBx4Srhbrd3HonYmyKhWJkvQyTWTYE2jvfPgYx2aCbPmq8MCYko7ce78hEN9mpq2xlrztVhguYPc+GQ==",
-      "path": "nuget.packaging/7.3.1",
-      "hashPath": "nuget.packaging.7.3.1.nupkg.sha512"
-    },
-    "NuGet.ProjectModel/7.3.1": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-trlYZ5QO+qU1dNs/FSwTqKlT40DuCDIXjRhV8t//vB/GGPsJJphLZJEMFy07necKwxd4rIWVMnc9Eik7Hl9KJw==",
-      "path": "nuget.projectmodel/7.3.1",
-      "hashPath": "nuget.projectmodel.7.3.1.nupkg.sha512"
-    },
-    "NuGet.Protocol/7.3.1": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-vYd5vtCJ/tpMQjbAs6rrftNgeh5Ip1w7tnEsDZCpGObKgUgOxHQBekCul3TnzmbNgobvJEkDJNaec5/ZBv66Hg==",
-      "path": "nuget.protocol/7.3.1",
-      "hashPath": "nuget.protocol.7.3.1.nupkg.sha512"
-    },
-    "NuGet.Versioning/7.3.1": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-TJrQWSmD1vakfav7qIhDXgDFfaZFfMJ+v6P8tcND9ZqXajD5B/ZzaoGYNzL4D3eDue6vAOUvwzu42G+19JNVUA==",
-      "path": "nuget.versioning/7.3.1",
-      "hashPath": "nuget.versioning.7.3.1.nupkg.sha512"
     },
     "System.CodeDom/6.0.0": {
       "type": "package",
@@ -1943,13 +1238,6 @@
       "sha512": "sha512-rrs2u7DRMXQG2yh0oVyF/vLwosfRv20Ld2iEpYcKwQWXHjfV+gFXNQsQ9p008kR9Ou4pxBs68Q6/9zC8Gi1wjg==",
       "path": "system.identitymodel.tokens.jwt/8.16.0",
       "hashPath": "system.identitymodel.tokens.jwt.8.16.0.nupkg.sha512"
-    },
-    "System.Reflection.MetadataLoadContext/9.0.11": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-e1VyD3dnov4F7vIxyZrY93d5G3n7gXqIAs+ItXjleLLoxpUip9o7OAuZuR8YdTB8b5CESr1nCjREhrkzoLXDog==",
-      "path": "system.reflection.metadataloadcontext/9.0.11",
-      "hashPath": "system.reflection.metadataloadcontext.9.0.11.nupkg.sha512"
     },
     "System.Security.Cryptography.ProtectedData/9.0.18": {
       "type": "package",

@@ -22,7 +22,6 @@ using Microsoft.AspNetCore.Components.Server;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
-using Microsoft.VisualStudio.Web.CodeGenerators.Mvc.Templates.BlazorIdentity;
 using MudBlazor.Services;
 using IdentityRevalidatingAuthenticationStateProvider = Jedster.WebApp.IdentityRevalidatingAuthenticationStateProvider;
 

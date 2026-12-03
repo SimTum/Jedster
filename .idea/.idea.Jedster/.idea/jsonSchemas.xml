@@ -14,6 +14,9 @@
                   <Item>
                     <option name="path" value="Jedster.WebApp/appsettings.Development.json" />
                   </Item>
+                  <Item>
+                    <option name="path" value="Jedster.WebApp/appsettings.json" />
+                  </Item>
                 </list>
               </option>
             </SchemaInfo>
